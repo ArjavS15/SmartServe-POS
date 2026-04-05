@@ -1,0 +1,19 @@
+/* SmartServe POS - Main App Styles */
+
+/* Remove default styles */
+.App-logo,
+.App-header,
+.App-link {
+  display: none;
+}
+
+/* Ensure full height */
+html, body, #root, .App {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.App {
+  min-height: 100vh;
+}

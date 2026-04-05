@@ -1,0 +1,131 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast / Clean SaaS)",
+  "design_philosophy": "A clean, hyper-functional, mobile-first SaaS interface inspired by Stripe, Notion, and Linear. Emphasizes 1px borders, subtle shadows, crisp typography, and high-contrast blue primary accents. The interface must prioritize speed, scanability, and clarity for point-of-sale environments.",
+  "typography": {
+    "fonts": {
+      "headings": "'Outfit', sans-serif",
+      "body": "'Inter', sans-serif",
+      "mono": "'JetBrains Mono', monospace"
+    },
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl font-semibold tracking-tight leading-none",
+      "h2": "text-2xl sm:text-3xl font-semibold tracking-tight",
+      "h3": "text-xl font-medium tracking-tight",
+      "h4": "text-lg font-medium tracking-tight",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm leading-snug",
+      "overline": "text-xs font-semibold uppercase tracking-[0.2em]"
+    },
+    "rules": [
+      "Headings must use Outfit with tight letter spacing (tracking-tight).",
+      "Body text must use Inter for maximum legibility in dense data grids.",
+      "Never use pure black or grey-on-grey text; adhere strictly to the provided color palette for text hierarchy."
+    ]
+  },
+  "colors": {
+    "background": {
+      "primary": "#FFFFFF",
+      "secondary": "#F8FAFC"
+    },
+    "borders": {
+      "default": "#E5E7EB"
+    },
+    "brand": {
+      "primary": "#2563EB",
+      "hover": "#1D4ED8"
+    },
+    "status": {
+      "success": "#16A34A",
+      "warning": "#F59E0B",
+      "error": "#DC2626"
+    },
+    "text": {
+      "primary": "#0F172A",
+      "secondary": "#475569",
+      "muted": "#94A3B8"
+    },
+    "rules": [
+      "Primary brand color (#2563EB) should be used sparingly for primary actions (CTAs, selected states) to avoid visual fatigue.",
+      "Background secondary (#F8FAFC) should be used for the sidebar, off-canvas menus, or nested card backgrounds to create depth.",
+      "Borders must be exclusively 1px solid #E5E7EB. Avoid heavy drop shadows in default states."
+    ]
+  },
+  "spacing_and_layout": {
+    "scale": "Tailwind standard (p-2, p-4, p-6, p-8)",
+    "container_padding": "p-6 or p-8 for primary containers. Dense grids can use p-4.",
+    "border_radius": "rounded-lg for main containers, rounded-md for nested elements (buttons, inputs).",
+    "patterns": {
+      "dashboard": "Control Room grid style. Base grid-cols-1 md:grid-cols-3 lg:grid-cols-4. Gap-6.",
+      "pos_order_screen": "Split layout. 12-column grid. Products side: col-span-12 lg:col-span-8. Cart side: col-span-12 lg:col-span-4. Ensure Cart is sticky on desktop.",
+      "kitchen_display": "Kanban board style. 3 fixed-width columns (To Cook, Preparing, Completed). Use h-full and custom scrollbars.",
+      "table_floor_view": "Responsive grid (grid-cols-2 md:grid-cols-4 lg:grid-cols-6) representing tables. Gap-4. Square aspect ratio for tables."
+    }
+  },
+  "components": {
+    "cards": {
+      "style": "Flat with 1px border (#E5E7EB), white background, no shadow by default. Hover state: subtle lift (-translate-y-0.5) and shadow-sm.",
+      "internal_spacing": "p-6"
+    },
+    "buttons": {
+      "primary": "bg-[#2563EB] text-white hover:bg-[#1D4ED8] rounded-md font-medium transition-colors duration-200",
+      "secondary": "bg-white text-[#0F172A] border border-[#E5E7EB] hover:bg-[#F8FAFC] rounded-md font-medium transition-colors",
+      "ghost": "text-[#475569] hover:text-[#0F172A] hover:bg-[#F8FAFC] rounded-md"
+    },
+    "inputs": {
+      "style": "bg-white border border-[#E5E7EB] text-[#0F172A] placeholder-[#94A3B8] rounded-md focus:ring-2 focus:ring-[#2563EB]/20 focus:border-[#2563EB] transition-all"
+    },
+    "navigation": {
+      "sidebar": "Collapsible sidebar. Background #F8FAFC. Right border 1px #E5E7EB. Active links get bg-white and subtle shadow or #2563EB text.",
+      "header": "Sticky header with backdrop-blur-md bg-white/80, bottom border 1px #E5E7EB."
+    },
+    "charts": {
+      "library": "Recharts wrapped in Shadcn",
+      "styling": "Remove default grid lines. Use #2563EB for primary data lines/bars. Use #F8FAFC for chart backgrounds."
+    }
+  },
+  "motion": {
+    "library": "Framer Motion",
+    "rules": [
+      "Use subtle micro-interactions. POS systems need to feel instantaneous.",
+      "Hover transitions: 150ms ease-in-out.",
+      "Page/Tab transitions: Simple opacity fade (0 to 1) over 200ms. No heavy slide animations that slow down workflow.",
+      "Cart additions: Slight scale bump (scale 1.05 down to 1) to confirm action."
+    ]
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Stroke width 2.0. Clean, technical, and recognizable."
+  },
+  "media": {
+    "avatars": {
+      "chef_user": "https://images.unsplash.com/photo-1759521296144-fe6f2d2dc769?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBjaGVmJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc1Mjg1Nzc4fDA&ixlib=rb-4.1.0&q=85",
+      "manager_user": "https://images.pexels.com/photos/3814446/pexels-photo-3814446.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    "products": {
+      "burger": "https://images.pexels.com/photos/2271107/pexels-photo-2271107.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "gourmet_burger_2": "https://images.pexels.com/photos/1108117/pexels-photo-1108117.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "burger_basic": "https://images.unsplash.com/photo-1550547660-d9450f859349?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwYnVyZ2VyfGVufDB8fHx8MTc3NTI4NTc3OHww&ixlib=rb-4.1.0&q=85"
+    },
+    "backgrounds": {
+      "auth_hero": "https://images.unsplash.com/photo-1685040235380-a42a129ade4e?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjByZXN0YXVyYW50JTIwaW50ZXJpb3J8ZW58MHx8fHwxNzc1Mjg1Nzc4fDA&ixlib=rb-4.1.0&q=85"
+    }
+  },
+  "testing": {
+    "attributes": [
+      "All interactive elements must include a 'data-testid' attribute (e.g., data-testid='pos-add-to-cart-button')."
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Strictly adhere to the exact color hex codes provided in the 'colors' object. Do not use generic Tailwind blue/slate unless it perfectly maps.",
+    "The UI is a SaaS POS system. Emphasize grid layouts, clear data hierarchy, and 1px borders. No heavy shadows or glassmorphism unless specified for the sticky header.",
+    "Implement the Dashboard with Recharts for the Analytics view.",
+    "Implement the Order screen using a CSS Grid split (products on the left, sticky cart on the right).",
+    "Kitchen Display System must visually separate statuses into Kanban-style columns.",
+    "Ensure the sidebar is collapsible to maximize screen real estate for the POS order view.",
+    "Integrate the provided real product/chef image URLs into the UI instead of using text placeholders.",
+    "All components should be constructed using standard React (.js) with Tailwind CSS. Incorporate framer-motion for subtle state changes.",
+    "Build Shadcn components by customizing their tailwind classes directly to match the border and color rules provided here.",
+    "Include an AI Insights panel on the dashboard that surfaces text recommendations with a subtle primary color (#2563EB) highlight or icon."
+  ]
+}
